@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-16",
-  "startDate": "2026-11-09",
-  "endDate": "2026-11-15",
+  "updatedAt": "2026-11-30",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
   "hit": [
     {
       "code1": "38146",
@@ -21,12 +21,6 @@
       }
     },
     {
-      "code1": "37996",
-      "code2": "75076",
-      "title": "DESTINY",
-      "artist": "GANGAA"
-    },
-    {
       "code1": "",
       "code2": "71184",
       "title": "ҮРГЭЛЖ ХАМТДАА",
@@ -38,27 +32,10 @@
       }
     },
     {
-      "code1": "37629",
-      "code2": "74709",
-      "title": "ТҮҮНДЭЭ \"АМЬДРАЛ\" УСК ДУУ",
-      "artist": "MC COLLECTION"
-    },
-    {
-      "code1": "37525",
-      "code2": "74605",
-      "title": "БОДЛЫН ГҮНЭЭС",
-      "artist": "MORNINGSTAR"
-    },
-    {
-      "code1": "",
-      "code2": "70127",
-      "title": "HOT LINE",
-      "artist": "КИВИ ХАМТЛАГ",
-      "alternateCodes": {
-        "code1": [
-          "30509"
-        ]
-      }
+      "code1": "37996",
+      "code2": "75076",
+      "title": "DESTINY",
+      "artist": "GANGAA"
     },
     {
       "code1": "",
@@ -72,10 +49,82 @@
       }
     },
     {
-      "code1": "38025",
-      "code2": "75105",
-      "title": "5AMINMYSOUL",
-      "artist": "Gangaa & Sai"
+      "code1": "",
+      "code2": "70127",
+      "title": "HOT LINE",
+      "artist": "КИВИ ХАМТЛАГ",
+      "alternateCodes": {
+        "code1": [
+          "30509"
+        ]
+      }
+    },
+    {
+      "code1": "37525",
+      "code2": "74605",
+      "title": "БОДЛЫН ГҮНЭЭС",
+      "artist": "MORNINGSTAR"
+    },
+    {
+      "code1": "",
+      "code2": "72003",
+      "title": "ЗУУН ХУВЬ",
+      "artist": "BX & ЭГШИГЛЭН",
+      "alternateCodes": {
+        "code1": [
+          "32003"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "71596",
+      "title": "САНААНДГҮЙ УЧРАЛ",
+      "artist": "ДРАМЫН 4",
+      "alternateCodes": {
+        "code1": [
+          "31596"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "71058",
+      "title": "БУРУУ ЭРГЭЛТ УСК ДУУ",
+      "artist": "ДЭЛГЭРМӨРӨН.Т",
+      "alternateCodes": {
+        "code1": [
+          "30327"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "70807",
+      "title": "ТӨГС ТӨГӨЛДӨР",
+      "artist": "BX",
+      "alternateCodes": {
+        "code1": [
+          "35079"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "71085",
+      "title": "ЭРХҮҮГИЙН ХАВАР",
+      "artist": "ЖАРГАЛСАЙХАН.Д",
+      "alternateCodes": {
+        "code1": [
+          "30643"
+        ]
+      }
+    },
+    {
+      "code1": "37808",
+      "code2": "74888",
+      "title": "ҮРГЭЛЖ ХАМТДАА 2",
+      "artist": "ICE TOP"
     },
     {
       "code1": "",
@@ -96,56 +145,6 @@
       "alternateCodes": {
         "code1": [
           "31349"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "72003",
-      "title": "ЗУУН ХУВЬ",
-      "artist": "BX & ЭГШИГЛЭН",
-      "alternateCodes": {
-        "code1": [
-          "32003"
-        ]
-      }
-    },
-    {
-      "code1": "37994",
-      "code2": "75074",
-      "title": "BLUESS",
-      "artist": "GANGAA & JAGYZE"
-    },
-    {
-      "code1": "",
-      "code2": "70716",
-      "title": "ДӨРВӨН УЛИРАЛ ХОЁР АМРАГ",
-      "artist": "ЧИНГИС & МИНЖИНСОР.Э",
-      "alternateCodes": {
-        "code1": [
-          "30246"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "71085",
-      "title": "ЭРХҮҮГИЙН ХАВАР",
-      "artist": "ЖАРГАЛСАЙХАН.Д",
-      "alternateCodes": {
-        "code1": [
-          "30643"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "70040",
-      "title": "ХАМГИЙН САЙХАН НЬ",
-      "artist": "OPOZIT ХАМТЛАГ",
-      "alternateCodes": {
-        "code1": [
-          "31775"
         ]
       }
     },
@@ -173,12 +172,34 @@
     },
     {
       "code1": "",
-      "code2": "71032",
-      "title": "ЯНАГ ЦЭЦЭГ",
-      "artist": "НИКИТОН ХАМТЛАГ",
+      "code2": "71322",
+      "title": "ХАЙР НЬ АРЫГ НЬ ДААНА",
+      "artist": "КИВИ ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "30478"
+          "32600"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "71821",
+      "title": "DON’T STOP",
+      "artist": "УКА",
+      "alternateCodes": {
+        "code1": [
+          "35491"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "70588",
+      "title": "СҮҮЛИЙН УЯНГА",
+      "artist": "LEMONS ХАМТЛАГ",
+      "alternateCodes": {
+        "code1": [
+          "35019"
         ]
       }
     },
@@ -195,6 +216,28 @@
     },
     {
       "code1": "",
+      "code2": "70040",
+      "title": "ХАМГИЙН САЙХАН НЬ",
+      "artist": "OPOZIT ХАМТЛАГ",
+      "alternateCodes": {
+        "code1": [
+          "31775"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "70928",
+      "title": "ГҮНЖ",
+      "artist": "SHAGGY",
+      "alternateCodes": {
+        "code1": [
+          "35192"
+        ]
+      }
+    },
+    {
+      "code1": "",
       "code2": "72877",
       "title": "ЭВДЭРХИЙ ХҮН",
       "artist": "ROKIT BAY & УЯНГА",
@@ -205,64 +248,24 @@
       }
     },
     {
-      "code1": "37650",
-      "code2": "74730",
-      "title": "3030",
-      "artist": "B.TAMIR"
-    },
-    {
       "code1": "",
-      "code2": "72027",
-      "title": "БИ ЭР ХҮНД ХАЙРТАЙ \"ЖҮЖГИЙН ДУУ\"",
-      "artist": "ПОП ЭМЭГТЭЙ ДУУЧИД",
+      "code2": "71032",
+      "title": "ЯНАГ ЦЭЦЭГ",
+      "artist": "НИКИТОН ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "32027"
+          "30478"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "70588",
-      "title": "СҮҮЛИЙН УЯНГА",
-      "artist": "LEMONS ХАМТЛАГ",
+      "code2": "70716",
+      "title": "ДӨРВӨН УЛИРАЛ ХОЁР АМРАГ",
+      "artist": "ЧИНГИС & МИНЖИНСОР.Э",
       "alternateCodes": {
         "code1": [
-          "35019"
-        ]
-      }
-    },
-    {
-      "code1": "37808",
-      "code2": "74888",
-      "title": "ҮРГЭЛЖ ХАМТДАА 2",
-      "artist": "ICE TOP"
-    },
-    {
-      "code1": "37755",
-      "code2": "74835",
-      "title": "ХАРАНГА",
-      "artist": "GANGBAY"
-    },
-    {
-      "code1": "",
-      "code2": "70638",
-      "title": "ЧИ МИНЬ БАЙГАА БОЛОХООР",
-      "artist": "ХУРД ХАМТЛАГ",
-      "alternateCodes": {
-        "code1": [
-          "30655"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "71322",
-      "title": "ХАЙР НЬ АРЫГ НЬ ДААНА",
-      "artist": "КИВИ ХАМТЛАГ",
-      "alternateCodes": {
-        "code1": [
-          "32600"
+          "30246"
         ]
       }
     },
@@ -278,48 +281,60 @@
       }
     },
     {
+      "code1": "38025",
+      "code2": "75105",
+      "title": "5AMINMYSOUL",
+      "artist": "Gangaa & Sai"
+    },
+    {
       "code1": "",
-      "code2": "71058",
-      "title": "БУРУУ ЭРГЭЛТ УСК ДУУ",
-      "artist": "ДЭЛГЭРМӨРӨН.Т",
+      "code2": "71540",
+      "title": "БҮСГҮЙ",
+      "artist": "ХУРД ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "30327"
+          "31540"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "71596",
-      "title": "САНААНДГҮЙ УЧРАЛ",
-      "artist": "ДРАМЫН 4",
+      "code2": "72541",
+      "title": "БОРООНД УРСАХ НУЛИМС",
+      "artist": "FIRE ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "31596"
+          "32541"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "73917",
-      "title": "МЭДЭХГҮЙ",
-      "artist": "MORNINGSTAR",
+      "code2": "71249",
+      "title": "АМЬДРАЛ",
+      "artist": "САРАНТУЯА.Б",
       "alternateCodes": {
         "code1": [
-          "36837"
+          "35824"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "71821",
-      "title": "DON’T STOP",
-      "artist": "УКА",
+      "code2": "71210",
+      "title": "САРАН",
+      "artist": "НААГИЙ",
       "alternateCodes": {
         "code1": [
-          "35491"
+          "35859"
         ]
       }
+    },
+    {
+      "code1": "37629",
+      "code2": "74709",
+      "title": "ТҮҮНДЭЭ \"АМЬДРАЛ\" УСК ДУУ",
+      "artist": "MC COLLECTION"
     }
   ]
 }
