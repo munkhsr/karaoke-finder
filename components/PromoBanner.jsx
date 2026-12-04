@@ -4,8 +4,8 @@ import { useEffect, useRef } from 'react';
 import { Icon } from './Icons';
 import { trackEvent } from '../lib/analytics.mjs';
 
-// Temporarily off: set to true to open the popup on the homepage again.
-const PROMO_ENABLED = false;
+// Opens the popup on the homepage. Set to false to turn it off.
+const PROMO_ENABLED = true;
 
 export default function PromoBanner() {
   const dialog = useRef(null);
