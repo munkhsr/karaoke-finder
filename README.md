@@ -54,7 +54,7 @@ Every Monday at 12:00 Ulaanbaatar time, `.github/workflows/weekly-hits.yml` runs
 
 ## Homepage popup
 
-`components/PromoBanner.jsx` opens the popup when the homepage is loaded or refreshed (not on in-app navigation back to `/`); `PROMO_ENABLED` turns it off. The partner shown is set in `lib/promo.mjs`: the image in `public/assets/partners/`, its alt text, the phone number, and `hotspot`, the phone number's box on the image in percent. Only that box dials the number. Set `POPUP_PARTNER` to `null` to show the house ad instead. Opening sends `banner_impression` and tapping the number sends `banner_click`, both with `banner_id` (e.g. `zuno-drive`) and `banner_placement: popup`.
+`components/PromoBanner.jsx` opens the popup when the homepage is loaded or refreshed (not on in-app navigation back to `/`); `PROMO_ENABLED` turns it off. The partner shown is set in `lib/promo.mjs`: the image in `public/assets/partners/`, its alt text, the phone number, and `hotspot`, the phone number's box on the image in percent. Only that box dials the number. Set `POPUP_PARTNER` to `null` to show the house ad instead. `PAGE_PARTNERS` in the same file does the same for the homepage banner (`home`, under the search box) and the banner under the song codes (`song_detail`): an image plus one or more tappable boxes (`links`), e.g. ZUNO's Facebook page and phone number. Taps send `banner_click` with `banner_target` (`facebook`, `phone`). Opening sends `banner_impression` and tapping the number sends `banner_click`, both with `banner_id` (e.g. `zuno-drive`) and `banner_placement: popup`.
 
 ## Files
 
