@@ -52,6 +52,10 @@ Every Monday at 12:00 Ulaanbaatar time, `.github/workflows/weekly-hits.yml` runs
 - The workflow needs the repository secret `GA4_SERVICE_ACCOUNT_JSON`: a Google Cloud service-account JSON key whose email has Viewer access to the GA4 property.
 - Songs are matched by `song_title`. Titles shared by several catalogue songs are skipped unless the `artist` event-scoped custom dimension is registered in GA4; once it is, the script uses it automatically.
 
+## Homepage popup
+
+`components/PromoBanner.jsx` opens the popup when the homepage is loaded or refreshed (not on in-app navigation back to `/`); `PROMO_ENABLED` turns it off. The partner shown is set in `lib/promo.mjs`: the image in `public/assets/partners/`, its alt text, the phone number, and `hotspot`, the phone number's box on the image in percent. Only that box dials the number. Set `POPUP_PARTNER` to `null` to show the house ad instead. Opening sends `banner_impression` and tapping the number sends `banner_click`, both with `banner_id` (e.g. `zuno-drive`) and `banner_placement: popup`.
+
 ## Files
 
 - `components/KaraokeApp.jsx`: search, menu, cards, favorites, clipboard and detail dialog.
