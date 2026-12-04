@@ -417,4 +417,10 @@ body:has(.karaoke-app.is-searching) .install-offer { display:none; }
 .house-banner-link:hover { background:#9b53cc; }
 .house-banner-link:focus-visible { outline:2px solid #e1b8ff; outline-offset:4px; }
 .house-banner-favorites { margin:20px 0 0; }
+/* Partner banners: the image is the banner; only the hotspots are links. */
+.partner-banner { position:relative; margin:0 0 25px; overflow:hidden; border:1px solid #c6f13540; border-radius:14px; background:#07080a; }
+.partner-banner img { display:block; width:100%; height:auto; }
+.partner-banner-song_detail { margin:20px 0 0; border-radius:12px; }
+.partner-hotspot { position:absolute; border-radius:999px; }
+.partner-hotspot:focus-visible { outline:3px solid #fff; outline-offset:2px; }
 .house-banner-favorites h2 { font-size:18px; }

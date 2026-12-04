@@ -11,6 +11,7 @@ import { Icon, Microphone } from './Icons';
 import { artistImage } from '../lib/artists.mjs';
 import { favoriteKey, restoreFavorites } from '../lib/favorites.mjs';
 import { songUrl } from '../lib/song-links.mjs';
+import { PAGE_PARTNERS } from '../lib/promo.mjs';
 import { scheduleNoResults, scheduleSuccessfulSearch, trackCodeCopied, trackSongCodeView, trackEvent } from '../lib/analytics.mjs';
 
 const index = buildIndex(catalogue);
@@ -29,6 +30,9 @@ function PhotoCredit({ song }) {
 }
 function Banner({ detailed=false }) {
   const ref=useRef(null);
+  const placement=detailed?'song_detail':'home';
+  const partner=PAGE_PARTNERS[placement];
+  const tracking=partner?{banner_id:partner.id,banner_placement:placement,banner_kind:'partner'}:{banner_id:detailed?'house-favorites':'house-advertise',banner_placement:placement,banner_kind:'house'};
   useEffect(()=>{
     const element=ref.current;
     if(!element||!('IntersectionObserver' in window))return;
@@ -39,14 +43,21 @@ function Banner({ detailed=false }) {
       cancel();
       if(visible&&!sent&&document.visibilityState==='visible')timer=setTimeout(()=>{
         if(!visible||document.visibilityState!=='visible')return;
-        sent=true;trackEvent('banner_impression',{banner_id:detailed?'house-favorites':'house-advertise',banner_placement:detailed?'song_detail':'home',banner_kind:'house'});
+        sent=true;trackEvent('banner_impression',tracking);
       },1000);
     };
     const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&entries[0].intersectionRatio>=0.5;start();},{threshold:[0,0.5]});
     observer.observe(element);document.addEventListener('visibilitychange',start);
     return ()=>{cancel();observer.disconnect();document.removeEventListener('visibilitychange',start);};
   },[detailed]);
-  const onClick=()=>trackEvent('banner_click',{banner_id:detailed?'house-favorites':'house-advertise',banner_placement:detailed?'song_detail':'home',banner_kind:'house'});
+  const onClick=()=>trackEvent('banner_click',tracking);
+  if(partner) return <aside ref={ref} className={`partner-banner partner-banner-${placement}`} aria-label="Сурталчилгаа">
+    <img src={partner.image} width={partner.width} height={partner.height} alt={partner.alt} loading={detailed?'eager':'lazy'}/>
+    {partner.links.map(({target,href,external,label,hotspot})=><a key={target} className="partner-hotspot" href={href} aria-label={label}
+      {...(external?{target:'_blank',rel:'noopener noreferrer'}:{})}
+      style={{left:`${hotspot.left}%`,top:`${hotspot.top}%`,width:`${hotspot.width}%`,height:`${hotspot.height}%`}}
+      onClick={()=>trackEvent('banner_click',{...tracking,banner_target:target})}/>)}
+  </aside>;
   return <aside ref={ref} className={`house-banner${detailed?' house-banner-favorites':''}`} aria-label={detailed?'Хадгалсан дуунуудын тухай':'Сурталчилгаа байршуулах'}>
     <span className="house-banner-label">{detailed?'ДУРТАЙ ДУУНУУД':'ХАМТРАН АЖИЛЛАХ'}</span>
     <h2>{detailed?'Дуртай дуугаа хадгалаарай':'Танай брэнд энд байрших боломжтой'}</h2>
