@@ -6,7 +6,7 @@ import { trackEvent } from '../lib/analytics.mjs';
 import { POPUP_PARTNER as partner } from '../lib/promo.mjs';
 
 // Opens the popup on the homepage. Set to false to turn it off.
-const PROMO_ENABLED = true;
+const PROMO_ENABLED = false;
 
 export default function PromoBanner() {
   const dialog = useRef(null);
