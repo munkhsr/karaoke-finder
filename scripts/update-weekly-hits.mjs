@@ -1,9 +1,13 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {createSign} from 'node:crypto';
 import {rankWeeklyHits} from '../lib/weekly-ranking.mjs';
-const local=new Date(Date.now()+8*3600000).toISOString().slice(0,10);
-if(local<'2026-11-02') { console.log('Weekly ranking starts November 2, 2026.'); process.exit(0); }
-if(new Date(local+'T00:00:00Z').getUTCDay()!==1)throw new Error('Only Monday updates are permitted');
+const today=new Date(Date.now()+8*3600000).toISOString().slice(0,10);
+if(today<'2026-11-02') { console.log('Weekly ranking starts November 2, 2026.'); process.exit(0); }
+// GitHub can start the Monday schedule many hours late, sometimes after midnight
+// in Ulaanbaatar. Anchor on this week's Monday so a late or manual run still
+// ranks the previous calendar week (Monday through Sunday).
+const sinceMonday=(new Date(today+'T00:00:00Z').getUTCDay()+6)%7;
+const local=new Date(Date.parse(today+'T00:00:00Z')-sinceMonday*86400000).toISOString().slice(0,10);
 const credentials=JSON.parse(process.env.GA4_SERVICE_ACCOUNT_JSON||'null');
 if(!credentials?.client_email||!credentials?.private_key)throw new Error('GA4_SERVICE_ACCOUNT_JSON is required');
 const encode=value=>Buffer.from(JSON.stringify(value)).toString('base64url');
