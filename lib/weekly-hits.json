@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07",
-  "startDate": "2026-11-30",
-  "endDate": "2026-12-06",
+  "updatedAt": "2026-12-21",
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-20",
   "hit": [
     {
       "code1": "38146",
@@ -32,12 +32,6 @@
       }
     },
     {
-      "code1": "37996",
-      "code2": "75076",
-      "title": "DESTINY",
-      "artist": "GANGAA"
-    },
-    {
       "code1": "",
       "code2": "71021",
       "title": "ШҮРЭН БУГУЙВЧ УСК ДУУ",
@@ -47,6 +41,18 @@
           "30370"
         ]
       }
+    },
+    {
+      "code1": "37525",
+      "code2": "74605",
+      "title": "БОДЛЫН ГҮНЭЭС",
+      "artist": "MORNINGSTAR"
+    },
+    {
+      "code1": "37996",
+      "code2": "75076",
+      "title": "DESTINY",
+      "artist": "GANGAA"
     },
     {
       "code1": "",
@@ -60,12 +66,6 @@
       }
     },
     {
-      "code1": "37525",
-      "code2": "74605",
-      "title": "БОДЛЫН ГҮНЭЭС",
-      "artist": "MORNINGSTAR"
-    },
-    {
       "code1": "",
       "code2": "71596",
       "title": "САНААНДГҮЙ УЧРАЛ",
@@ -73,17 +73,6 @@
       "alternateCodes": {
         "code1": [
           "31596"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "72297",
-      "title": "ХОЁР ХОЁРЫН ТАВ",
-      "artist": "ЭГШИГЛЭН",
-      "alternateCodes": {
-        "code1": [
-          "32297"
         ]
       }
     },
@@ -100,50 +89,6 @@
     },
     {
       "code1": "",
-      "code2": "72003",
-      "title": "ЗУУН ХУВЬ",
-      "artist": "BX & ЭГШИГЛЭН",
-      "alternateCodes": {
-        "code1": [
-          "32003"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "70928",
-      "title": "ГҮНЖ",
-      "artist": "SHAGGY",
-      "alternateCodes": {
-        "code1": [
-          "35192"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "71085",
-      "title": "ЭРХҮҮГИЙН ХАВАР",
-      "artist": "ЖАРГАЛСАЙХАН.Д",
-      "alternateCodes": {
-        "code1": [
-          "30643"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "70807",
-      "title": "ТӨГС ТӨГӨЛДӨР",
-      "artist": "BX",
-      "alternateCodes": {
-        "code1": [
-          "35079"
-        ]
-      }
-    },
-    {
-      "code1": "",
       "code2": "71058",
       "title": "БУРУУ ЭРГЭЛТ УСК ДУУ",
       "artist": "ДЭЛГЭРМӨРӨН.Т",
@@ -155,23 +100,23 @@
     },
     {
       "code1": "",
-      "code2": "70361",
-      "title": "НАМАЙГ ДАГААД ЦЭНГЭ",
-      "artist": "ЛЮМИНО ХАМТЛАГ",
+      "code2": "72297",
+      "title": "ХОЁР ХОЁРЫН ТАВ",
+      "artist": "ЭГШИГЛЭН",
       "alternateCodes": {
         "code1": [
-          "30645"
+          "32297"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "70588",
-      "title": "СҮҮЛИЙН УЯНГА",
-      "artist": "LEMONS ХАМТЛАГ",
+      "code2": "72003",
+      "title": "ЗУУН ХУВЬ",
+      "artist": "BX & ЭГШИГЛЭН",
       "alternateCodes": {
         "code1": [
-          "35019"
+          "32003"
         ]
       }
     },
@@ -183,6 +128,23 @@
       "alternateCodes": {
         "code1": [
           "31777"
+        ]
+      }
+    },
+    {
+      "code1": "37808",
+      "code2": "74888",
+      "title": "ҮРГЭЛЖ ХАМТДАА 2",
+      "artist": "ICE TOP"
+    },
+    {
+      "code1": "",
+      "code2": "71085",
+      "title": "ЭРХҮҮГИЙН ХАВАР",
+      "artist": "ЖАРГАЛСАЙХАН.Д",
+      "alternateCodes": {
+        "code1": [
+          "30643"
         ]
       }
     },
@@ -199,46 +161,34 @@
     },
     {
       "code1": "",
-      "code2": "71821",
-      "title": "DON’T STOP",
-      "artist": "УКА",
+      "code2": "70928",
+      "title": "ГҮНЖ",
+      "artist": "SHAGGY",
       "alternateCodes": {
         "code1": [
-          "35491"
+          "35192"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "71322",
-      "title": "ХАЙР НЬ АРЫГ НЬ ДААНА",
-      "artist": "КИВИ ХАМТЛАГ",
+      "code2": "70588",
+      "title": "СҮҮЛИЙН УЯНГА",
+      "artist": "LEMONS ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "32600"
+          "35019"
         ]
       }
     },
     {
-      "code1": "37808",
-      "code2": "74888",
-      "title": "ҮРГЭЛЖ ХАМТДАА 2",
-      "artist": "ICE TOP"
-    },
-    {
-      "code1": "38025",
-      "code2": "75105",
-      "title": "5AMINMYSOUL",
-      "artist": "Gangaa & Sai"
-    },
-    {
       "code1": "",
-      "code2": "70716",
-      "title": "ДӨРВӨН УЛИРАЛ ХОЁР АМРАГ",
-      "artist": "ЧИНГИС & МИНЖИНСОР.Э",
+      "code2": "70807",
+      "title": "ТӨГС ТӨГӨЛДӨР",
+      "artist": "BX",
       "alternateCodes": {
         "code1": [
-          "30246"
+          "35079"
         ]
       }
     },
@@ -255,45 +205,23 @@
     },
     {
       "code1": "",
-      "code2": "70040",
-      "title": "ХАМГИЙН САЙХАН НЬ",
-      "artist": "OPOZIT ХАМТЛАГ",
+      "code2": "71322",
+      "title": "ХАЙР НЬ АРЫГ НЬ ДААНА",
+      "artist": "КИВИ ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "31775"
+          "32600"
         ]
       }
     },
     {
       "code1": "",
-      "code2": "71032",
-      "title": "ЯНАГ ЦЭЦЭГ",
-      "artist": "НИКИТОН ХАМТЛАГ",
+      "code2": "70361",
+      "title": "НАМАЙГ ДАГААД ЦЭНГЭ",
+      "artist": "ЛЮМИНО ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "30478"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "72721",
-      "title": "ҮҮЛЭН ДОМОГ",
-      "artist": "БОЛД.Д & ROKIT BAY",
-      "alternateCodes": {
-        "code1": [
-          "32721"
-        ]
-      }
-    },
-    {
-      "code1": "",
-      "code2": "72146",
-      "title": "НАДААС ЧИ",
-      "artist": "АГИЙМАА.Э",
-      "alternateCodes": {
-        "code1": [
-          "32146"
+          "30645"
         ]
       }
     },
@@ -310,12 +238,84 @@
     },
     {
       "code1": "",
+      "code2": "73473",
+      "title": "ГАНГАН ЦАГААН",
+      "artist": "GANGBAY",
+      "alternateCodes": {
+        "code1": [
+          "36389"
+        ]
+      }
+    },
+    {
+      "code1": "",
       "code2": "71540",
       "title": "БҮСГҮЙ",
       "artist": "ХУРД ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
           "31540"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "70040",
+      "title": "ХАМГИЙН САЙХАН НЬ",
+      "artist": "OPOZIT ХАМТЛАГ",
+      "alternateCodes": {
+        "code1": [
+          "31775"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "72437",
+      "title": "ШӨНИЙН ҮНСЭЛТ",
+      "artist": "УРНАА",
+      "alternateCodes": {
+        "code1": [
+          "32437"
+        ]
+      }
+    },
+    {
+      "code1": "38025",
+      "code2": "75105",
+      "title": "5AMINMYSOUL",
+      "artist": "Gangaa & Sai"
+    },
+    {
+      "code1": "",
+      "code2": "72146",
+      "title": "НАДААС ЧИ",
+      "artist": "АГИЙМАА.Э",
+      "alternateCodes": {
+        "code1": [
+          "32146"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "71821",
+      "title": "DON’T STOP",
+      "artist": "УКА",
+      "alternateCodes": {
+        "code1": [
+          "35491"
+        ]
+      }
+    },
+    {
+      "code1": "",
+      "code2": "72721",
+      "title": "ҮҮЛЭН ДОМОГ",
+      "artist": "БОЛД.Д & ROKIT BAY",
+      "alternateCodes": {
+        "code1": [
+          "32721"
         ]
       }
     },
@@ -332,12 +332,12 @@
     },
     {
       "code1": "",
-      "code2": "73473",
-      "title": "ГАНГАН ЦАГААН",
-      "artist": "GANGBAY",
+      "code2": "71032",
+      "title": "ЯНАГ ЦЭЦЭГ",
+      "artist": "НИКИТОН ХАМТЛАГ",
       "alternateCodes": {
         "code1": [
-          "36389"
+          "30478"
         ]
       }
     }
